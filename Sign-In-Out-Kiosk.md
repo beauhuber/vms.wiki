@@ -1,0 +1,1 @@
+Our kiosks are touch screen computers with bar code scanners or number pads.  They run Google Chrome in kiosk mode. I will post more information about this setup later.  
