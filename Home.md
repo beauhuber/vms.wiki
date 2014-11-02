@@ -5,7 +5,7 @@ Developed for Bettendorf Community School District.
 
 ## Requirements: 
 Requires a web server that supports PHP and MySQL.
-(Test with Apache)
+(Tested with Apache)
 
 phpMyAdmin is also highly recommend if you don't know MySQL.
 http://www.phpmyadmin.net/  
