@@ -25,7 +25,7 @@ When you visit the sign in kiosk demo you will be forced to choose a location; p
 ## Sign In Log Demo:
 http://www.huber-home.org/dev_sites/vms/visitlog/?action=currently
 
-Since this is a demo somethings are broken; like adding a student
+Since this is a demo somethings are broken; like adding a student and the links to the student information system.
 
 Also depending on usage the log may be empty for the current day, you can choose 11/2/2014 for some log entries.  
 
