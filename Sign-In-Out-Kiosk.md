@@ -5,3 +5,9 @@ Here are some step by step directions on how to setup Chrome in kiosk mode: http
 
 ## Kiosk with Number pad entry
 ![kiosk with number pad](https://lh6.googleusercontent.com/-qolSU_ngDCw/VFeUa7Xt44I/AAAAAAAAIak/kQ22OdS9kcY/w529-h685-no/IMG_20141103_075217324.jpg)
+
+## Kiosk with bar code scanner
+![newer kiosk with bar code](https://lh3.googleusercontent.com/cOX6ohLlB7y-YDtpefAY0xF_lyOV3AizsVUq3DGc588=w1076-h685-no)
+
+## POS/Kiosk with bar code scanner
+![pos kiosk](https://lh6.googleusercontent.com/41peB2qRRwUR7NdeCCJg_gtwqxh7oL7ZDeYTHRkE8ms=w752-h685-no)
