@@ -33,3 +33,6 @@ Also depending on usage the log may be empty for the current day, you can choose
 I run this on a public web server but I have the  /vms/visitlog/ directory restricted to our internal IP range.  
 
 In the event of an emergency there is a log that can be viewed from any connection but it contains less information. /vms/visitlog-public/
+
+## Adding Students:
+I start with a fresh database every school year.  This allows me to export our student data from our student information system and import it into the VMS database using phpMyAdmin.
